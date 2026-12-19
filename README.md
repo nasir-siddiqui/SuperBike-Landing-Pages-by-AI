@@ -14,7 +14,7 @@ Explore three versions of the website created using different AI tools.
 
 | AI Platform | Website Preview |
 |---|---|
-| 🤖 ChatGPT | [View Website](YOUR_CHATGPT_WEBSITE_URL) |
+| 🤖 ChatGPT | [View Website](https://superbike-landing-pages-by-ai-ogx3.vercel.app/) |
 | ✨ Google Gemini | [View Website](https://sites.google.com/view/apex-scale-miniature-superbike/full-page-embed) |
 | 🎨 Canva AI | [View Website](https://quokka-1s8frw.my.canva.site/) |
 
